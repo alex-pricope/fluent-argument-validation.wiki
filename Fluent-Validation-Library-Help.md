@@ -124,5 +124,7 @@ private void SomeDictionaryMethod(IDictionary<int, int> inputDictionary)
             inputDictionary.Check().MinimumKeysCount(x);
         }
 ```
-
+## NUGET package
 The package is now available on nuget.org: https://www.nuget.org/packages/Fluent.Argument.Validation/
+Use the package manager console or window to add the helper into your project.
+Current version: 0.9.1
