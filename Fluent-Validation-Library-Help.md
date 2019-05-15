@@ -33,8 +33,6 @@ Given a class with a method called SomeNumericFunction that has the below input,
 The project supports method chains for advanced scenarios called _Criterias_ 
 The available criteria are (subject to change)
 * And()
-* Or() (Not fully implemented)
-* Having() (Not fully implemented)
 
 These criterias can be used for advanced scenarios like below:
 
@@ -126,3 +124,5 @@ private void SomeDictionaryMethod(IDictionary<int, int> inputDictionary)
             inputDictionary.Check().MinimumKeysCount(x);
         }
 ```
+
+The package is now available on nuget.org: https://www.nuget.org/packages/Fluent.Argument.Validation/
