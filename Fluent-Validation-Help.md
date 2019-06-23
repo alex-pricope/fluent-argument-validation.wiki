@@ -1,5 +1,11 @@
 # Welcome to the fluent-argument-validation
 
+# Updated in 0.9.2 - Breaking change - renamed 2 functions that had a spelling mistake
+```C#
+value.Check().IsGreaterThen(X) -> value.Check().IsGreaterThan(X)
+value.Check().IsLessThen(X) -> value.Check().IsLessThan(X)
+```
+
 This project is an attempt to help developers do argument validation easier. It supports the following types
 * String
 * Object
