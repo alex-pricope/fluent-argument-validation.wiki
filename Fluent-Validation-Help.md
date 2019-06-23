@@ -25,8 +25,8 @@ Given a class with a method called SomeNumericFunction that has the below input,
             inputNumber.Check().IsBetween(1, 10);
             inputNumber.Check().IsPositive();
             inputNumber.Check().IsNegative();
-            inputNumber.Check().IsGreaterThen(0);
-            inputNumber.Check().IsLessThen(10);
+            inputNumber.Check().IsGreaterThan(0);
+            inputNumber.Check().IsLessThan(10);
         }
 ```
 ## Method Chains
@@ -42,7 +42,7 @@ These criterias can be used for advanced scenarios like below:
             inputString.Check().IsNotEmpty().And.LengthBetween(20, 30);
 
             inputString.Length.Check().IsPositive()
-                .And.IsGreaterThen(30);
+                .And.IsGreaterThan(30);
         }
 
         private void SomeObjectFunction(object inputObject)
@@ -67,8 +67,8 @@ The full list of numeric first level variations is:
             inputNumber.Check().IsBetween(x, y);
             inputNumber.Check().IsPositive();
             inputNumber.Check().IsNegative();
-            inputNumber.Check().IsGreaterThen(x);
-            inputNumber.Check().IsLessThen(x);
+            inputNumber.Check().IsGreaterThan(x);
+            inputNumber.Check().IsLessThan(x);
         }
 ```
 ## Object Variations
@@ -104,8 +104,8 @@ private void SomeObjectFunction(object inputObject)
         {
             inputDateTime.Check().IsBetween(DateTime.UtcNow, DateTime.UtcNow.AddDays(2));
             inputDateTime.Check().IsValid();
-            inputDateTime.Check().IsGreaterThen(DateTime.UtcNow);
-            inputDateTime.Check().IsLessThen(DateTime.UtcNow);
+            inputDateTime.Check().IsGreaterThan(DateTime.UtcNow);
+            inputDateTime.Check().IsLessThan(DateTime.UtcNow);
         }
 
 ```
