@@ -1,6 +1,6 @@
 # Welcome to the fluent-argument-validation
 
-# Updated in 0.9.2 - Breaking change - renamed 2 functions that had a spelling mistake
+### Updated in 0.9.2 - Breaking change - renamed 2 functions that had a spelling mistake
 ```C#
 value.Check().IsGreaterThen(X) -> value.Check().IsGreaterThan(X)
 value.Check().IsLessThen(X) -> value.Check().IsLessThan(X)
